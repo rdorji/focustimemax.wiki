@@ -1,1 +1,1 @@
-Welcome to the focustimemax wiki!
+Welcome to Rinzin Dorji!
